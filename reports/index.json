@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261206-211448-9gvn",
+      "title": "Mylo Da Reaper",
+      "commanders": [
+        "Mylo Da Reaper"
+      ],
+      "guild": {
+        "id": "37E9423C-3119-E511-8D0D-AC162DAE8ACD",
+        "name": "The Pug Group",
+        "tag": "PUGS"
+      },
+      "dateStart": "2026-12-07T02:14:48.000Z",
+      "dateEnd": "2026-12-07T03:55:04.379Z",
+      "dateLabel": "12/6/2026, 9:14:48 PM - 12/6/2026, 10:55:04 PM",
+      "url": "https://MylovisPugs.github.io/PUGSlogs/?report=20261206-211448-9gvn",
+      "publishedBy": "MylovisPugs",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 27,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 27
+      }
+    },
+    {
       "id": "20261206-211448-ih5o",
       "title": "Mylo Da Reaper",
       "commanders": [
