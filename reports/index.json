@@ -9,6 +9,46 @@
   },
   "entries": [
     {
+      "id": "20261209-210626-nk12",
+      "title": "Mylo Da Reaper, Rosa Thunderkin",
+      "commanders": [
+        "Mylo Da Reaper",
+        "Rosa Thunderkin"
+      ],
+      "guild": {
+        "id": "37E9423C-3119-E511-8D0D-AC162DAE8ACD",
+        "name": "The Pug Group",
+        "tag": "PUGS"
+      },
+      "dateStart": "2026-12-10T02:06:26.000Z",
+      "dateEnd": "2026-12-10T03:14:44.193Z",
+      "dateLabel": "12/9/2026, 9:06:26 PM - 12/9/2026, 10:14:44 PM",
+      "url": "https://MylovisPugs.github.io/PUGSlogs/?report=20261209-210626-nk12",
+      "publishedBy": "MylovisPugs",
+      "summary": {
+        "borderlandsPct": 0.16129032258064516,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 26,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 3,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 2,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 47
+      }
+    },
+    {
       "id": "20261206-211448-9gvn",
       "title": "Mylo Da Reaper",
       "commanders": [
